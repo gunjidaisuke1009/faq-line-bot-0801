@@ -1,0 +1,7 @@
+flask
+python-dotenv
+gunicorn
+line-bot-sdk
+openai
+google-api-python-client
+google-auth
